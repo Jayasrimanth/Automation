@@ -1,0 +1,21 @@
+[project]
+name = "aitrendsbot"
+version = "0.1.0"
+description = "Autonomous AI-Trend Video Generation & Publishing Agent"
+dependencies = [
+    "langchain>=0.2",
+    "langgraph>=0.1",
+    "langchain-groq",
+    "tavily-python",
+    "moviepy==1.0.3",
+    "Pillow",
+    "requests",
+    "google-api-python-client",
+    "langsmith",
+    "python-dotenv",
+    "boto3",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
